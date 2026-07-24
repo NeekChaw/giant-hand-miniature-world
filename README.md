@@ -1,3 +1,5 @@
+> 🌐 英文版 README：[README_EN.md](README_EN.md)
+
 # giant-hand-miniature-world
 
 一个 Claude Code / Codex skill：给定任意一本书、一部电影、一段回忆录或一个历史事件，生成"巨手用复古钢笔在纸上书写，笔尖流出处涌现出指甲盖大小的微缩场景"这一视觉风格的图像 prompt。
@@ -8,6 +10,15 @@
   <sub>示例：以《小王子》为输入生成的效果图</sub>
 </p>
 
+## 目录
+
+- [这个 skill 解决的问题](#这个-skill-解决的问题)
+- [目录结构](#目录结构)
+- [安装方式](#安装方式)
+- [使用示例](#使用示例)
+- [版权提醒](#版权提醒)
+- [致谢](#致谢)
+
 ## 这个 skill 解决的问题
 
 "巨手 + 微缩场景"这个视觉母题在 AI 生图圈已经比较常见，单靠模板套用很容易生成一张"看着眼熟"的图。这个 skill 的核心不是模板本身，而是**策展逻辑**——按一套明确的筛选标准（见 [`references/curation-rubric.md`](references/curation-rubric.md)），从一部作品里挑出真正有辨识度、非大众答案的场景组合，再拼装成最终 prompt。
@@ -16,7 +27,8 @@
 
 ```
 giant-hand-miniature-world/
-├── README.md                          ← 你正在看的这个文件
+├── README.md                          ← 中文版说明（本仓库默认）
+├── README_EN.md                       ← 英文版说明
 ├── SKILL.md                           ← 主流程文件，Claude 读取此文件了解完整工作流
 ├── references/
 │   ├── curation-rubric.md             ← 选材策展标准（这是本 skill 真正的护城河）
